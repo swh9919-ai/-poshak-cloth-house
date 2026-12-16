@@ -344,7 +344,7 @@ document.getElementById("checkoutForm").addEventListener("submit", async e => {
       whatsappWindow.close();
     }
 
-    alert("Order could not be saved. Please try again.");
+    alert("Order could not be saved: " + error.message);
 
   } finally {
     if (submitButton) submitButton.disabled = false;
